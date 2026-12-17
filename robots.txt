@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://flaviadornellas.com.br/sitemap.xml
+Sitemap: https://www.flaviadornellas.com.br/sitemap.xml
